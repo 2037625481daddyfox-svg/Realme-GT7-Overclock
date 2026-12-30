@@ -1,0 +1,6 @@
+id=realme_gt7_overclock_yierbubu
+name=真我GT7超频（一二布布版）
+version=2.8.000
+versionCode=280000
+author=DaddyFox
+description=Realme GT7 RMX6688 AE031 自适应版本；不锁定固件显示版本号和 OTA 编号；保留内核及显示驱动兼容性验证，未知环境暂停自动加载；支持 60/90/120/144/165Hz、LTPO/ADFR 可选管理及 WebUI 控制。

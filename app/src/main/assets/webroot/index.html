@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'"><meta name="theme-color" content="#fff7f1"><title>Realme GT7 Adaptive · 一二和布布</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><div class="brand"><span class="brand-mark">♡</span><div><b>GT7 ADAPTIVE</b><small>一二和布布 · 屏幕控制小屋</small></div></div><button id="reload" class="apply-or-refresh" aria-label="应用所选刷新率" title="应用所选刷新率"><span id="reloadIcon">↻</span><small id="reloadLabel">应用</small></button></header>
+<section class="couple-card"><div class="couple-copy"><small>YIER × BUBU · DISPLAY STUDIO</small><b>把每一次切换都变得软乎乎 ♡</b><span>一二和布布一直陪着你</span></div><div class="couple-art"><i class="heart h1">♥</i><i class="heart h2">♥</i><i class="spark s1">✦</i><img src="couple.gif" alt="一二和布布亲密贴贴"/></div></section>
+<section class="hero"><div><small>当前活动刷新率</small><div class="reading"><strong id="hz">—</strong><span>Hz</span></div><p id="res">正在读取显示模式</p></div><div class="status"><span id="state">正在连接</span><small>开机目标</small><b id="target">120 Hz</b></div></section>
+<section class="panel rates-panel"><div class="section-head"><div><b>挑一个喜欢的档位</b><small>1280 × 2800 · 高分辨率</small></div><span>五档可选</span></div><div class="rates">
+<button data-hz="60" aria-label="60Hz"><span class="avatar"><img class="yier" src="yier.gif" alt="一二"><img class="bubu" src="bubu.gif" alt="布布"></span><strong>60</strong><small>省电</small></button>
+<button data-hz="90" aria-label="90Hz"><span class="avatar"><img class="yier" src="yier.gif" alt="一二"><img class="bubu" src="bubu.gif" alt="布布"></span><strong>90</strong><small>轻柔</small></button>
+<button data-hz="120" aria-label="120Hz"><span class="avatar"><img class="yier" src="yier.gif" alt="一二"><img class="bubu" src="bubu.gif" alt="布布"></span><strong>120</strong><small>日常</small></button>
+<button data-hz="144" aria-label="144Hz"><span class="avatar"><img class="yier" src="yier.gif" alt="一二"><img class="bubu" src="bubu.gif" alt="布布"></span><strong>144</strong><small>流畅</small></button>
+<button data-hz="165" aria-label="165Hz"><span class="avatar"><img class="yier" src="yier.gif" alt="一二"><img class="bubu" src="bubu.gif" alt="布布"></span><strong>165</strong><small>超频</small></button>
+</div><p class="hint">点选头像只会选择档位；点击右上角圆形按钮后才会真正应用。未选中是一二，选中后变成布布。</p></section>
+<section class="panel diagnostics"><div class="section-head"><div><b>屏幕健康状态</b><small>驱动 · DSI · PHY</small></div><span id="link">检查中</span></div><div class="diag-grid"><div><small>链路数据</small><p id="values">—</p></div><div><small>运行提示</small><p id="note" class="note"></p></div></div></section>
+<section class="panel ltpo-panel"><div class="section-head"><div><b>LTPO / ADFR 策略管理</b><small>可选增强 · 默认关闭</small></div><span id="ltpoState">未启用</span></div><p class="hint">开启后管理自适应刷新策略，并随当前档位同步刷新率下限；可能增加功耗与发热。</p><button id="ltpoToggle" class="ltpo-toggle">启用 LTPO 管理</button><p id="ltpoNote" class="note">建议先确认基础刷新率切换稳定，再启用此功能。</p></section>
+<section class="tools"><button id="pause">暂停开机加载</button><small>重启后默认请求 120Hz · 原始驱动保持不变</small></section>
+</main><footer><div id="msg" aria-live="polite">正在读取模块状态…</div><div class="footer-note">MADE WITH ♡ BY DADDYFOX</div></footer>
+<dialog id="dialog"><h3 id="dialogTitle"></h3><p id="dialogText"></p><div class="actions"><button id="cancelDialog" class="secondary">取消</button><button id="confirmDialog">继续</button></div></dialog><script src="app.js"></script></body></html>

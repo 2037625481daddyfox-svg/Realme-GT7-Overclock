@@ -1,0 +1,16 @@
+Realme GT7 Adaptive 2.8.000 — DaddyFox
+
+- 模块 ID：realme_gt7_overclock_yierbubu。
+- 作者署名：DaddyFox。
+- APK applicationId：com.gt7.overclock；旧版与新版 APK 可并存。
+- 修正 APK WebView 与 Kotlin RootBridge 的命令调用契约。
+- 移除固定固件显示 ID 和 OTA 编号检查。
+- 保留精确内核、AE031 面板、三个已验证显示驱动 Build ID 和 KO SHA-256 检查。
+- 保留旧模块配置迁移；安装新版前必须先停用旧模块并重启。
+- 原始 gt7_trial.ko 保持逐字节不变。
+
+限制：
+- 未提供驱动源代码。
+- 原始 KO 内部作者元数据和 vermagic 未修改。
+- 内核版本字符串包含历史构建后缀，作为 ABI 兼容性检查保留。
+- 本版本不是通用内核/OTA 驱动；仅当内核与显示驱动栈仍匹配已验证基准时，才可能兼容固件/OTA 字符串变化。
